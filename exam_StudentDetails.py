@@ -4,7 +4,7 @@ def student_details(name, USN, college, city, course,marks):
         "USN": USN,
         "college": college,
         "city": city,
-        "course": course
+        "course": course,
         "marks" :marks
     }
 
@@ -24,3 +24,4 @@ print("Student college :", display_details["college"])
 print("Student city :", display_details["city"])
 print("Student course :", display_details["course"])
 print("student course:",display_details["marks"])
+print("shifa naaz")
